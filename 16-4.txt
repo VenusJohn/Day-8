@@ -1,0 +1,16 @@
+class Main
+{
+  static int i;
+  static float j;
+  static double k;
+  static long l;
+  static String s;
+public static void main(String args[]) // predefined static method
+{
+System.out.println(" Default i value:" + i);
+System.out.println(" Default j value:" + j);
+System.out.println(" Default k value:" + k);
+System.out.println(" Default l value:" + l);
+System.out.println(" Default s value:" + s);
+}
+}

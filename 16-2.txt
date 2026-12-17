@@ -1,0 +1,26 @@
+class Emp
+{
+int empno;
+String ename;
+public Emp()
+{
+System.out.println("From default");
+}
+public Emp(int empno,String ename){
+  this.empno=empno;
+  this.ename=ename;
+   System.out.println(empno +"\n"+ ename);
+}
+void display(){
+  System.out.println("From method:"+empno +"\n"+ ename);
+}
+}
+class Main
+{
+public static void main(String args[])
+{
+Emp e=new Emp();
+e=new Emp(101,"VENUS");
+e.display();
+}
+}
